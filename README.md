@@ -1,11 +1,11 @@
-# TarotcuaHalle - Luận Giải Vũ Trụ Cùng AI
+# TarotcuaHalle — Luận Giải Vũ Trụ Cùng AI
 
-Trải nghiệm bốc bài Tarot 3D trực quan kết hợp bộ máy luận giải Tarot từ sách "Tarot Chú Giải" và trí tuệ nhân tạo Google Gemini AI.
+Trải nghiệm bốc bài Tarot 3D trực quan kết hợp bộ máy luận giải Tarot từ sách **"Tarot Chú Giải"** và trí tuệ nhân tạo **Google Gemini AI**.
 
-- **Tên dự án**: TarotcuaHalle
-- **Tên miền**: [tarotcuahalle.com](https://tarotcuahalle.com) (hoặc GitHub Pages: `https://dhao1601.github.io/tarotcuahalle/`)
-- **Tác giả / Thương hiệu**: Halle
-- **Công nghệ**: Three.js, MediaPipe Hands, Google Gemini API, Vanilla JavaScript, CSS Glassmorphism
+- **Tên dự án:** TarotcuaHalle (TarotKMS)
+- **Tên miền:** [tarotcuahalle.com](https://tarotcuahalle.com) (GitHub Pages: `https://lephuonghaha.github.io/TarotKMS/`)
+- **Tác giả / Thương hiệu:** Halle ([@lephuonghaha](https://github.com/lephuonghaha))
+- **Công nghệ:** Three.js, MediaPipe Hands, Node.js, MySQL, Google Gemini API, Vanilla JavaScript, CSS Glassmorphism
 
 ---
 
@@ -61,13 +61,12 @@ Trải nghiệm bốc bài Tarot 3D trực quan kết hợp bộ máy luận gi�
     ```
   - **Phản hồi**: Trả về bài đọc định dạng Markdown chi tiết theo triết lý **Direct Answer First** (trả lời trực diện vào câu hỏi ngay từ câu đầu tiên), đối chiếu dữ liệu sách số hóa và phân tích dòng chảy năng lượng 3 lá.
 
-
 ---
 
 ## Cấu Trúc Dự Án Chuẩn
 
 ```text
-tarotcuahalle/
+TarotKMS/
 ├── assets/                 # Tài nguyên tĩnh (ảnh bìa, hiệu ứng, bộ 78 lá bài JPG)
 │   ├── cards/              # Hình ảnh 78 lá bài Tarot
 │   ├── back.png            # Mặt sau lá bài
@@ -103,6 +102,4 @@ Hệ thống cơ sở dữ liệu MySQL chuẩn InnoDB utf8mb4 tích hợp 3 ngu
 2. **Hành Trình Tarot**: Câu chuyện nguyên mẫu tâm lý học & định hướng Yes/No/Maybe.
 3. **Dự đoán thời gian trong Tarot - Philippe Ngô**: Mốc thời gian dự đoán sự việc (Lửa/Nước/Khí/Đất).
 
-Xem chi tiết hướng dẫn cài đặt và ERD tại [data/database/README.md](file:///e:/ChangeOC/tarotcuabin/tarotcuahalle/data/database/README.md).
-
-
+Xem chi tiết hướng dẫn cài đặt và ERD tại [data/database/README.md](./data/database/README.md).
